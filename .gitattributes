@@ -1,0 +1,31 @@
+
+# Auto detect text files and normalize line endings
+* text=auto
+
+# Force UTF-8 for common text files
+*.cs     text diff=csharp
+*.shader text
+*.json   text
+*.xml    text
+*.asmdef text
+*.txt    text
+*.md     text
+
+# Binary files
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.tga    binary
+*.psd    binary
+*.fbx    binary
+*.prefab binary
+*.unity  binary
+*.wav    binary
+*.mp3    binary
+*.ogg    binary
+*.mp4    binary
+*.mov    binary
+*.anim   binary
+*.controller binary
+*.asset  binary
